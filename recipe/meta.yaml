@@ -3,7 +3,7 @@
 
 package:
   name: r-textminer
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4fd1c661b7105be6daec93836c3dceea0a3c49e498a75145fbf76807320ff617
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
